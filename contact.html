@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="products.html">Ürünler</a>
+        <a href="cart.html">Sepet</a>
+        <a href="contact.html">İletişim</a>
+    </nav>
+
+    <div>
+        <h2 class="sari-baslik">Bize Ulaşın</h2>
+        <p>Soru ve önerileriniz için aşağıdaki formu doldurabilirsiniz.</p>
+        
+        <form onsubmit="alert('Mesajınız gönderildi!'); return false;">
+            <div class="form-alani">
+                <label>Adınız Soyadınız:</label>
+                <input type="text" required>
+            </div>
+            <div class="form-alani">
+                <label>E-posta Adresiniz:</label>
+                <input type="email" required>
+            </div>
+            <div class="form-alani">
+                <label>Mesajınız:</label>
+                <textarea rows="5" required></textarea>
+            </div>
+            <button type="submit" class="basit-buton">Gönder</button>
+        </form>
+    </div>
+
+    <footer class="footer">
+        <p>2026 Telefon Aksesuarcısı.</p>
+    </footer>
+
+</body>
+</html>

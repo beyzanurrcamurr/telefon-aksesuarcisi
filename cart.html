@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepetim</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="products.html">Ürünler</a>
+        <a href="cart.html">Sepet</a>
+        <a href="contact.html">İletişim</a>
+    </nav>
+
+    <div>
+        <h2 class="sari-baslik">Alışveriş Sepetiniz</h2>
+        
+        <table>
+            <tr>
+                <th>Ürün</th>
+                <th>Adet</th>
+                <th>Fiyat</th>
+            </tr>
+            <tr>
+                <td>Şeffaf Silikon Kılıf</td>
+                <td>1</td>
+                <td>₺150.00</td>
+            </tr>
+            <tr>
+                <td>Örgü Type-C Şarj Kablosu</td>
+                <td>2</td>
+                <td>₺240.00</td>
+            </tr>
+            <tr>
+                <td colspan="2" class="fiyat-yazisi">Genel Toplam:</td>
+                <td class="fiyat-yazisi">₺390.00</td>
+            </tr>
+        </table>
+
+        <h3 class="sari-baslik">Teslimat ve Ödeme Bilgileri</h3>
+        <form onsubmit="siparisiOnayla(event)">
+            <div class="form-alani">
+                <label>Adınız Soyadınız:</label>
+                <input type="text" required>
+            </div>
+            <div class="form-alani">
+                <label>Açık Adresiniz:</label>
+                <textarea rows="3" required></textarea>
+            </div>
+            <div class="form-alani">
+                <label>Kart Numarası:</label>
+                <input type="text" required maxlength="19">
+            </div>
+            <button type="submit" class="basit-buton">Siparişi Onayla</button>
+        </form>
+    </div>
+
+    <footer class="footer">
+        <p>2026 Telefon Aksesuarcısı.</p>
+    </footer>
+
+    <script src="scripts/myscript.js"></script>
+</body>
+</html>

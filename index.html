@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Sayfa</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="products.html">Ürünler</a>
+        <a href="cart.html">Sepet</a>
+        <a href="contact.html">İletişim</a>
+    </nav>
+
+    <div>
+        <h1 class="sari-baslik">Telefon Aksesuarcısı</h1>
+        
+        <div class="flex-duzen">
+            <div>
+                <br>
+                Şeffaf Silikon Kılıf + Ekran Koruyucu + Hızlı Şarj<br><br>
+                Mıknatıslı Tutucu + Örgü Kablo<br><br>
+                Kablosuz Kulaklık + Koruma Kılıfı<br><br><br>
+                
+                <a href="products.html" class="kirmizi-link">Tüm Ürünleri İncele</a><br>
+                <a href="cart.html" class="kirmizi-link">Sepetime Git</a><br>
+                <a href="contact.html" class="kirmizi-link">İletişim</a><br><br><br>
+
+                <button class="basit-buton" onclick="indirimKoduGoster()">Günün İndirimini Gör</button>
+                <p id="kampanya-sonuc" class="uyari-mesaji"></p>
+            </div>
+            
+            <div class="flex-duzen">
+                <img src="https://images.unsplash.com/photo-1603313011101-320f26a4f6f6?w=300" class="resim-yan" alt="Kılıf">
+                <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=300" class="resim-yan" alt="Kulaklık">
+                <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=300" class="resim-yan" alt="Şarj">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>2026 Telefon Aksesuarcısı.</p>
+    </footer>
+
+    <script src="scripts/myscript.js"></script>
+</body>
+</html>

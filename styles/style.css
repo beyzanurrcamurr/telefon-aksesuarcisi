@@ -1,0 +1,111 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 20px;
+}
+
+.navbar {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.navbar a {
+    color: #8b0000;
+    text-decoration: underline;
+    margin-right: 15px;
+    font-size: 18px;
+}
+
+.sari-baslik {
+    color: #DAA520; /* Arkadaşının kullandığı sarı tonu */
+}
+
+.kirmizi-link {
+    color: #8b0000;
+    text-decoration: underline;
+}
+
+.flex-duzen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.grid-duzen {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.urun-kart {
+    text-align: left;
+}
+
+.urun-kart img {
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+}
+
+.resim-yan {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.basit-buton {
+    background-color: #f0f0f0;
+    border: 1px solid #333;
+    padding: 5px 15px;
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.fiyat-yazisi {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-alani {
+    margin-bottom: 15px;
+}
+
+.form-alani label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-alani input, .form-alani textarea {
+    width: 300px;
+    padding: 5px;
+}
+
+.uyari-mesaji {
+    color: blue;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+th, td {
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.footer {
+    margin-top: 50px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+}
